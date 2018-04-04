@@ -13,7 +13,7 @@
 
 1. Double-click “SCRIV-POOL.bat” to run it.
 
-1. You can track mining process at pw.scriv.network.
+1. You can track mining process at [pw.scriv.network](http://pw.scriv.network/).
 
 ***
 
