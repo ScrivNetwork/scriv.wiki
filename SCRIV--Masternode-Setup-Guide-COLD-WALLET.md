@@ -115,6 +115,8 @@ Wright following lines:
 
 `port=7979`
 
+`externalip=type_your_external_ip:7979`
+
 `masternode=1`
 
 `masternodeaddr=type_your_external_ip:7979`
@@ -253,6 +255,8 @@ Navigate and configure scriv.conf
 `listen=1`
 
 `port=7979`
+
+`externalip=type_your_external_ip:7979`
 
 `masternode=1`
 
