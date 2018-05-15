@@ -258,7 +258,7 @@ Navigate and configure scriv.conf
 
 `sudo nano Scriv.conf`
 
-"Nano editor" will be opened. Paste this line in the end of the file:
+"Nano editor" will be opened. Paste this lines:
 
 `rpcallowip=127.0.0.1`
 
