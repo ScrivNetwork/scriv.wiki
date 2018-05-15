@@ -252,19 +252,27 @@ To install SCRIV wallet below commands one by one:
 
 `sudo make`
 
-Navigate and configure scriv.conf
+Wait for process to finish. It can take 20-30 min.
 
-`cd ~/.Scriv`
+`cd src`
 
-`sudo nano Scriv.conf`
+`sudo ./scrivd -daemon`
+
+`sudo watch ./scriv-cli getinfo`
+
+Wait for a wallet to synchronize all blocks. When `blocks` value will be equal to last block at [Block Explorer](https://explorer.scriv.network/), that means, you are ready to continue the setup.
+
+Hit "Ctrl+C" at your keyboard.
+
+***
+
+Now, Navigate and configure scriv.conf:
+
+`cd ~/.scrivcore/`
+
+`sudo nano scriv.conf`
 
 "Nano editor" will be opened. Paste this lines:
-
-`rpcallowip=127.0.0.1`
-
-`rpcuser=type_any_username`
-
-`rpcpassword=type_any_password`
 
 `server=1`
 
@@ -284,7 +292,20 @@ To save hit "Ctrl+O" -> Hit "Ctrl+X".
 
 ***
 
-Switch to your Windows OS wallet. After wallet launch and synchronization, go to “Masternodes” tab.
+Restart your Linux VPS wallet:
+
+`sudo ~/scriv/src/scriv-cli stop`
+
+Wait ~60 sec.
+
+`sudo ~/scriv/src/scrivd -daemon`
+
+
+***
+
+Switch to your Windows OS. Restart wallet.
+
+After wallet launch and synchronization, go to “Masternodes” tab.
 
 You will see your masternode with “MISSING” status.
 
