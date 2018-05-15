@@ -5,7 +5,7 @@ The technology of assuring, verification and timestamping of any digital data in
 powered by IPFS technology. Main attention is payed to safety, impartiality and cost-efficiency of
 data assuring, without an attraction of third-party.
 
-For more information http://scriv.network
+For more information https://scriv.network and [Whitepaper](https://scriv.network/docs/SCRIV-WP.pdf)
 
 
 ### Usecases
