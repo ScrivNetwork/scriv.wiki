@@ -1,7 +1,7 @@
 ### All steps to be done one by one.
 ### This markup will help you with easier guide understanding:
 
-`Code` - any input of output.
+`Code` - any input or output.
 
 _Recommendation_ - good practices for easier use.
 
