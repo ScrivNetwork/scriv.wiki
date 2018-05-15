@@ -1,4 +1,4 @@
--[Home](https://github.com/ScrivNetwork/scriv/wiki)
+- [Home](https://github.com/ScrivNetwork/scriv/wiki)
 
 ## Guides
 **Masternodes**
