@@ -218,13 +218,13 @@ To install dependencies run below commands one by one:
 
 `sudo apt-get install nano htop git -y`
 
-`sudo apt-get install build-essential libtool automake autoconf autogen libevent-dev pkg-config`
+`sudo apt-get install build-essential libtool automake autoconf autogen libevent-dev pkg-config -y`
 
-`sudo apt-get install autotools-dev autoconf pkg-config libssl-dev`
+`sudo apt-get install autotools-dev autoconf pkg-config libssl-dev -y`
 
 `sudo apt-get install libssl-dev libevent-dev bsdmainutils software-properties-common -y`
 
-`sudo apt-get install libgmp3-dev libevent-dev bsdmainutils libboost-all-dev`
+`sudo apt-get install libgmp3-dev libevent-dev bsdmainutils libboost-all-dev -y`
 
 `sudo add-apt-repository ppa:bitcoin/bitcoin`
 
