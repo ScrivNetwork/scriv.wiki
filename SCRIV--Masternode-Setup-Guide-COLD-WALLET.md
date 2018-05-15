@@ -152,7 +152,9 @@ Press ENTER for user information, type `Y` to confirm information.
 
 Add sudo privileges to created user: `usermod -aG sudo scriv`.
 
-Switch to scriv user: `su - username`.
+Switch to scriv user: `su - scriv`.
+
+***
 
 _If your VPS have <1GB of RAM, then run below commands one by one:_
 
@@ -166,7 +168,13 @@ _If your VPS have <1GB of RAM, then run below commands one by one:_
 
 `sudo nano etc/fstab`
 
+"Nano editor" will be opened. Paste this line in the end of the file:
+
 `/swapfile none swap sw 0 0`
+
+To save hit "Ctrl+O" -> Hit "Ctrl+X".
+
+***
 
 To setup Firewall run below commands one by one:
 
@@ -190,11 +198,15 @@ To setup Firewall run below commands one by one:
 
 `sudo ufw enable`
 
+***
+
 Install Fail2Ban:
 
 `sudo apt-get install fail2ban -y`
 
 `sudo service fail2ban start`
+
+***
 
 To install dependencies run below commands one by one:
 
@@ -221,6 +233,8 @@ To install dependencies run below commands one by one:
 `sudo apt-get install libdb4.8-dev libdb4.8++-dev`
 
 `sudo apt-get install libminiupnpc-dev`
+
+***
 
 To install SCRIV wallet below commands one by one:
 
