@@ -258,6 +258,8 @@ Navigate and configure scriv.conf
 
 `sudo nano Scriv.conf`
 
+"Nano editor" will be opened. Paste this line in the end of the file:
+
 `rpcallowip=127.0.0.1`
 
 `rpcuser=type_any_username`
