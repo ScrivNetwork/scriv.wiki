@@ -10,7 +10,6 @@
 - Linux OS
   - [For NVIDIA GPUs](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Linux-OS-Mining-Guide---NVIDIA-GPU)
   - [For AMD GPUs](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Linux-OS-Mining-Guide---AMD-GPU)
-- Mac OS
 
 ## Links
 - [Website](https://scriv.network/)
