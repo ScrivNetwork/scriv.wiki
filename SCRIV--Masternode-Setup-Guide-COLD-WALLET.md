@@ -310,7 +310,7 @@ You may be prompted for which text editor to use. Select your preference.
 
 At the end of the file, enter:
 
-@reboot /home/scriv/scriv/src/scrivd -daemon >/dev/null 2>&1
+`@reboot /home/scriv/scriv/src/scrivd -daemon >/dev/null 2>&1`
 
 To save hit "Ctrl+O" -> Hit "Ctrl+X"
 
