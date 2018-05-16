@@ -115,11 +115,11 @@ Wright following lines:
 
 `port=7979`
 
-`externalip=type_your_external_ip:7979`
+`externalip=type_your_vps_ip:7979`
 
 `masternode=1`
 
-`masternodeaddr=type_your_external_ip:7979`
+`masternodeaddr=type_your_vps_ip:7979`
 
 `masternodeprivkey=type_your_masternode_key`
 
@@ -130,7 +130,7 @@ Go to “Tools” -> Press “Open Masternode Configuration File”. Notepad wil
 
 Wright following lines:
 
-`your_mn_name your_external_ip:7979 your_masternode_key your_collateral_output your_index`
+`your_mn_name your_vps_ip:7979 your_masternode_key your_collateral_output your_index`
 
 Save and close this file. 
 
@@ -280,11 +280,11 @@ Now, Navigate and configure scriv.conf:
 
 `port=7979`
 
-`externalip=type_your_external_ip:7979`
+`externalip=type_your_vps_ip:7979`
 
 `masternode=1`
 
-`masternodeaddr=type_your_external_ip:7979`
+`masternodeaddr=type_your_vps_ip:7979`
 
 `masternodeprivkey=type_your_masternode_key`
 
@@ -299,6 +299,28 @@ Restart your Linux VPS wallet:
 Wait ~60 sec.
 
 `sudo ~/scriv/src/scrivd -daemon`
+
+***
+
+Enabling masternode auto-restart upon VPS reboot:
+
+`crontab -e`
+
+You may be prompted for which text editor to use. Select your preference.
+
+At the end of the file, enter:
+
+@reboot /home/scriv/scriv/src/scrivd -daemon >/dev/null 2>&1
+
+To save hit "Ctrl+O" -> Hit "Ctrl+X"
+
+To test this configuration, reboot your server with:
+
+`sudo reboot`
+
+When it comes back online, wait a few minutes, and then check to see that the masternode is running:
+
+ps ax | grep scriv
 
 
 ***
