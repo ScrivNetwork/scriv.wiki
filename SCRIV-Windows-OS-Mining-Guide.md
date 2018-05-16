@@ -1,5 +1,3 @@
-
-
 1. Download miner:
 * [CCMINER for NVIDIA GPU](http://scriv.network/files/ccminer-x64-2.2.4-cuda9.zip);
 * [SGMINER for AMD GPU](http://scriv.network/files/sgminer-gm.zip);
