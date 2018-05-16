@@ -1,22 +1,26 @@
 ## NVIDIA GPUs
 
-1. Install graphical card drivers and CUDA drivers;
+Install graphical card drivers and CUDA drivers;
 
-1. Open terminal and run:
+***
 
-2. `sudo apt-get install build-essential libcurl4-openssl-dev git automake`
+Open terminal and run:
 
-2. `sudo git clone https://github.com/tpruvot/ccminer.git`
+`sudo apt-get install build-essential libcurl4-openssl-dev git automake`
 
-2. `cd ccminer`
+`sudo git clone https://github.com/tpruvot/ccminer.git`
 
-2. `./autogen.sh`
+`cd ccminer`
 
-2. `./configure.sh`
+`./autogen.sh`
 
-2. `./build.sh`
+`./configure.sh`
 
-1. Create a configuration file for pool mining ([pw.scriv.network](https://pw.scriv.network/) in this example):
+`./build.sh`
+
+***
+
+Create a configuration file for pool mining ([pw.scriv.network](https://pw.scriv.network/) in this example):
 
 `sudo nano scriv-pool`
 
@@ -34,8 +38,9 @@ To save hit "Ctrl+O" -> Hit "Ctrl+X".
 
 If everything have been configured right - mining process will be started.
 
+***
 
-1. You can track mining process at [pw.scriv.network](http://pw.scriv.network/).
+You can track mining process at [pw.scriv.network](http://pw.scriv.network/).
 
 ***
 
