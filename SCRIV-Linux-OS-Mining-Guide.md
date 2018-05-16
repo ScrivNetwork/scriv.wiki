@@ -4,17 +4,17 @@
 
 1. Open terminal and run:
 
-`sudo apt-get install build-essential libcurl4-openssl-dev git automake`
+2. `sudo apt-get install build-essential libcurl4-openssl-dev git automake`
 
-`sudo git clone https://github.com/tpruvot/ccminer.git`
+2. `sudo git clone https://github.com/tpruvot/ccminer.git`
 
-`cd ccminer`
+2. `cd ccminer`
 
-`./autogen.sh`
+2. `./autogen.sh`
 
-`./configure.sh`
+2. `./configure.sh`
 
-`./build.sh`
+2. `./build.sh`
 
 1. Create a configuration file for pool mining ([pw.scriv.network](https://pw.scriv.network/) in this example):
 
