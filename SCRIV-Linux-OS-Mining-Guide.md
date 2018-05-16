@@ -1,4 +1,4 @@
-## NVIDIA GPUs
+# NVIDIA GPUs
 
 Install graphical card drivers and CUDA drivers.
 
