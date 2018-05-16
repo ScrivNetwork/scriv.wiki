@@ -1,4 +1,4 @@
-# NVIDIA GPUs
+# AMD GPUs
 
 Install drivers for your graphical card and amd-app-sdk toolkit.
 
