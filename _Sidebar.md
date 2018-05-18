@@ -10,6 +10,7 @@
 - Linux OS
   - [For NVIDIA GPUs](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Linux-OS-Mining-Guide---NVIDIA-GPU)
   - [For AMD GPUs](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Linux-OS-Mining-Guide---AMD-GPU)
+  - [SCRIV Linux OS Mining Guide CPU](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Linux-OS-Mining-Guide-CPU)
 
 ## Links
 - [Website](https://scriv.network/)
