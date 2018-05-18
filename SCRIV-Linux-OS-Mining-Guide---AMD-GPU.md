@@ -28,7 +28,7 @@ Open terminal and run:
 
 Create a configuration file for pool mining ([pw.scriv.network](https://pw.scriv.network/) in this example):
 
-`sudo nano scriv-pool`
+`sudo nano scriv-pool.sh`
 
 Paste this command:
 
@@ -38,9 +38,9 @@ Change `INSERT_YOUR_ADDRESS` to your SCRIV address.
 
 To save hit "Ctrl+O" -> Hit "Ctrl+X".
 
-`sudo chmod +x scriv-pool`
+`sudo chmod +x scriv-pool.sh`
 
-`./scriv-pool`
+`./scriv-pool.sh`
 
 If everything have been configured right - mining process will be started.
 
@@ -50,4 +50,4 @@ You can track mining process at [pw.scriv.network](http://pw.scriv.network/).
 
 ***
 
-**Solo-mining is disabled, you can mine on pool.**
+**Solo-mining is disabled, you can mine SCRIV at pools only.**
