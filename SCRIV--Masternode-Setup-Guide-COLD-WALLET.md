@@ -144,16 +144,6 @@ Close SCRIV wallet.
 
 Open Putty and login to your VPS as root.
 
-Create new user: `adduser scriv`.
-
-Type and retype the password for new user.
-
-Press ENTER for user information, type `Y` to confirm information.
-
-Add sudo privileges to created user: `usermod -aG sudo scriv`.
-
-Switch to scriv user: `su - scriv`.
-
 ***
 
 _If your VPS have <1GB of RAM, then run below commands one by one:_
