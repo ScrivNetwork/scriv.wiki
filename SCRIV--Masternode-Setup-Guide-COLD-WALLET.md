@@ -146,7 +146,7 @@ Open Putty and login to your VPS as root.
 
 ***
 
-_If your VPS have <1GB of RAM, then run below commands one by one:_
+_If your VPS has <1GB of RAM, then run below commands one by one:_
 
 `cd /`
 
