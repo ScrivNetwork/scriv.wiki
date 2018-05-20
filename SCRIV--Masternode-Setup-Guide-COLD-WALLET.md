@@ -238,6 +238,8 @@ To install dependencies run below commands one by one:
 
 To install SCRIV wallet below commands one by one:
 
+`cd`
+
 `sudo git clone https://github.com/ScrivNetwork/scriv.git`
 
 `cd scriv`
