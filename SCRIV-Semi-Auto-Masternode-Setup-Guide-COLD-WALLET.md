@@ -148,7 +148,11 @@ Open Putty and login to your VPS as root.
 
 Run:
 
-`wget https://raw.githubusercontent.com/wolfcryptogroup/xuma/master/xuma.py && python3 xuma.py`
+`wget https://raw.githubusercontent.com/wolfcryptogroup/xuma/master/xuma.py LINK && python3 xuma.py`
+
+Follow the instructions. Setup process can take 30-50 min.
+
+Wait for a wallet to synchronize all blocks. When `blocks` value will be equal to last block at [Block Explorer](https://explorer.scriv.network/), that means, you are ready to next step.
 
 ***
 
