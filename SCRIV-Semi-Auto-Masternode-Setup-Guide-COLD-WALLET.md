@@ -148,7 +148,7 @@ Open Putty and login to your VPS as root.
 
 Run:
 
-`wget https://raw.githubusercontent.com/wolfcryptogroup/xuma/master/xuma.py LINK && python3 xuma.py`
+`wget https://raw.githubusercontent.com/ScrivNetwork/scripts/master/scriv-mn.py && python3 scriv-mn.py`
 
 Follow the instructions. Setup process can take 30-50 min.
 
