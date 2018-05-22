@@ -1,1 +1,165 @@
-1
+### All steps to be done one by one.
+### This markup will help you with easier guide understanding:
+
+`Code` - any input or output.
+
+_Recommendation_ - good practices for easier use.
+
+**Important** - thing to pay additional attention.
+
+***
+
+## Requirements for running SCRIV cold wallet masternode on Linux VPS:
+* VPS (Virtual Personal Server) with Linux-based OS;
+* Last version of SCRIV wallet;
+* 100 000 SCRIV coins.
+***
+## Setup Linux-based VPS
+_This guide will show how to setup Vultr VPS, but you can use any other service._
+1. Visit Vultr website and create an account: https://www.vultr.com/?ref=7297544.
+1. Go to “Billing” and use any convenient method to top-up your account (10USD will be enough for first time).
+1. Go to “Servers” and press “+” (top right corner) to deploy new server.
+1. Choose server location (_You can choose closest to you_) -> Choose server type (_Ubuntu 14.04_) -> Choose server size (_Server priced at 5$/mo usually enough_) -> Enter server name or leave it blank -> Press “Deploy now”.
+1. Server will be deployed in a while.
+1. Go to server’s details page. You will see server’s IP Address, Username and Password.
+1. To access VPS download and install Putty.
+
+***
+
+# Install SCRIV wallet on your Windows OS machine
+
+## Download SCRIV wallet
+
+https://github.com/ScrivNetwork/scriv/releases
+
+## Launch and setting up SCRIV wallet
+
+Launch `scriv-qt.exe`.
+
+_If “Windows protected your PC” will pop-up, press “Learn more” -> Press “Run anyway”._
+
+_Leave default or set custom directory for ScrivCore folder._
+
+Wait for wallet to get fully synchronized. It will take a while, depends of network condition and blockchain length:
+
+![](https://image.ibb.co/gsM3QH/image.png)
+ 
+Go to “Setting” -> “Options” -> “Wallet” -> In “Expert” section switch on “Enable coin control features” and “Show Masternodes Tab” -> Hit “OK”:
+
+![](https://image.ibb.co/kzR6Cx/image.png)
+
+***
+
+# Taking safety precautions
+
+## Wallet encryption
+
+Inside wallet go to “Settings” -> Press “Encrypt wallet”.
+
+In appeared window type and repeat password -> Press “OK” -> Read warning and agree, pressing “OK”.
+
+Your wallet will be closed.
+
+![](https://image.ibb.co/nKVoQH/image.png)
+
+## Wallet backup
+Through Windows Explorer navigate to ScrivCore folder (by default its located in `C:\Users\*YOUR_USERNAME*\AppData\Roaming\ScrivCore`).
+
+Backup wallet.dat to the safe place (External HDD, cloud storage, etc).
+
+***
+
+# Windows OS wallet setup
+
+Go to “Receive” tab -> Enter any masternode name in “Label” field -> Press “Request payment” button.
+
+“Request Payment” windows will pop-up. Press “Copy address” button -> Press “Close” button.
+
+![](https://image.ibb.co/f3QSKc/image.png)
+
+Go to: “Send” tab -> Right-click to “Pay to” field -> “Paste”
+
+Your masternode’s name will appear in “Label” field.
+
+Type “100000” in “Amount” field -> Hit “Send button”
+
+“Unlock wallet” window will appear -> Type your password -> Hit “OK”
+
+“Confirm send coins” window will appear -> Check all requisites and Press “Yes”
+
+![](https://image.ibb.co/c89Jsx/image.png)
+
+Wait for 6 network confirmations. You can check it by proceeding to “Transactions” tab and double-clicking on your transfer transaction. Wait for status to got 6+ confirmations, and ![](https://image.ibb.co/jk52Kc/image.png) to appear.
+
+![](https://image.ibb.co/e8wsKc/image.png)
+
+Go to “Tools” -> ”Debug console”
+
+Type `masternode genkey` -> Copy and safe the response to text document.
+
+Type `masternode outputs` -> Copy and safe the response to text document.
+
+Go to “Tools” -> Press “Open Wallet Configuration File”. Notepad will be opened.
+
+Wright following lines:
+
+`rpcallowip=127.0.0.1`
+
+`rpcuser=type_any_username`
+
+`rpcpassword=type_any_password`
+
+`server=1`
+
+`listen=1`
+
+`port=7979`
+
+`externalip=type_your_vps_ip:7979`
+
+`masternode=1`
+
+`masternodeaddr=type_your_vps_ip:7979`
+
+`masternodeprivkey=type_your_masternode_key`
+
+
+Save and close this file.
+
+Go to “Tools” -> Press “Open Masternode Configuration File”. Notepad will be opened.
+
+Wright following lines:
+
+`your_mn_name your_vps_ip:7979 your_masternode_key your_collateral_output your_index`
+
+Save and close this file. 
+
+![](https://image.ibb.co/edxJQH/image.png)
+
+Close SCRIV wallet.
+
+***
+
+# Linux (Ubuntu OS) VPS wallet setup
+
+Open Putty and login to your VPS as root.
+
+***
+
+Run:
+
+`wget https://raw.githubusercontent.com/wolfcryptogroup/xuma/master/xuma.py && python3 xuma.py`
+
+***
+
+Switch to your Windows OS. Restart wallet.
+
+After wallet launch and synchronization, go to “Masternodes” tab.
+
+You will see your masternode with “MISSING” status.
+
+Right-click it and press “Start alias” -> Confirm by clicking “Yes” -> If everything is setted up fine, you will have “Successfully started masternode” message -> Hit “OK”.
+
+![](https://image.ibb.co/cDGsKc/image.png)
+
+_In several hours you masternode will start to receive rewards._
