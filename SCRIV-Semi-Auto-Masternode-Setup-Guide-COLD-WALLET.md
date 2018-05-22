@@ -156,7 +156,9 @@ Wait for a wallet to synchronize all blocks. When `blocks` value will be equal t
 
 ***
 
-Switch to your Windows OS. Restart wallet.
+# Switch to your Windows OS.
+
+Restart wallet.
 
 After wallet launch and synchronization, go to “Masternodes” tab.
 
