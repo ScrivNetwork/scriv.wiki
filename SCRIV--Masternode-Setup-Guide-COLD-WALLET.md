@@ -317,7 +317,9 @@ ps ax | grep scriv
 
 ***
 
-Switch to your Windows OS. Restart wallet.
+#Switch to your Windows OS.
+
+Restart wallet.
 
 After wallet launch and synchronization, go to “Masternodes” tab.
 
