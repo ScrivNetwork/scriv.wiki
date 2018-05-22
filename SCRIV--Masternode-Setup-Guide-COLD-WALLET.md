@@ -317,7 +317,7 @@ ps ax | grep scriv
 
 ***
 
-#Switch to your Windows OS.
+# Switch to your Windows OS.
 
 Restart wallet.
 
