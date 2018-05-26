@@ -33,6 +33,6 @@
 
 ***
 
-MiningPoolFun
+[MiningPoolFun](https://miningpoolfun.club/):
 
 `-a tribus -o stratum+tcp://miningpoolfun.club:8533 -u WALLET-ADDRESS -p c=SCRIV`
