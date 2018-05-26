@@ -1,5 +1,7 @@
 - [Home](https://github.com/ScrivNetwork/scriv/wiki)
 
+- [Mining pools' list](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list)
+
 ## Guides
 **Masternodes**
 - [Cold Automatic Wallet Guide](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Semi-Auto-Masternode-Setup-Guide-COLD-WALLET)
