@@ -1,50 +1,38 @@
-SCRIV pool
+[SCRIV pool](https://pw.scriv.network/):
+
+`-a tribus -o stratum+tcp://45.77.95.68:8533 -u INSERT_YOUR_ADDRESS -p c=SCRIV`
 
 ***
 
-Blocktrasher's pool
-
-***
-
-Arcpool:
+[Arcpool](https://arcpool.com/):
 
 `-a tribus -o stratum+tcp://eu1.arcpool.com:1709 -u <WALLET_ADDRESS> -p c=SCRIV -R 5`
 
 ***
 
-GOS:
+[GOS](http://gos.cx/):
 
-`-a tribus -o stratum+tcp://stratum.gos.cx:8500 -u [Wallet Address]-p c=SCRIV`
+`-a tribus -o stratum+tcp://stratum.gos.cx:8500 -u [Wallet Address] -p c=SCRIV`
 
 ***
 
-Protopoll:
+[Protopool](https://protopool.net/):
 
 `-a tribus -o stratum+tcp://eu1.protopool.net:8523 -u SCRIV_WALLET -p c=SCRIV -R 3`
 
 ***
 
-Tiny-Pool:
-
-`-a tribus -o stratum+tcp://pool.tiny-pool.com:8534 -u YOUR_WALLET -p c=SCRIV`
-
-***
-
-HashFaster:
+[HashFaster](http://hashfaster.com/):
 
 `-a tribus -o stratum+tcp://hashfaster.com:8533 -u <wallet> -p c=SCRIV`
 
 ***
 
-BroPool:
-
-`-a tribus -o stratum+tcp://bropool.net:8533 -u <YOUR_WALLET> -p c=SCRIV -R 3`
-
-***
-
-Cryptopool.party:
+[CryptoPool Party](https://cryptopool.party/):
 `-o stratum+tcp://cryptopool.party:8533 -u SCRIV_WALLET_ADDY -p minername`
 
 ***
 
-miningpoolfun.club
+MiningPoolFun
+
+`-a tribus -o stratum+tcp://miningpoolfun.club:8533 -u WALLET-ADDRESS -p c=SCRIV`
