@@ -29,6 +29,7 @@
 ***
 
 [CryptoPool Party](https://cryptopool.party/):
+
 `-o stratum+tcp://cryptopool.party:8533 -u SCRIV_WALLET_ADDY -p minername`
 
 ***
