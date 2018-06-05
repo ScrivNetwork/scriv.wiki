@@ -2,6 +2,8 @@
 
 - [Mining pools' list](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list)
 
+- [SCRIV coin emission](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-coin-emission)
+
 ## Guides
 **Masternodes**
 - [Cold Automatic Wallet Guide](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Semi-Auto-Masternode-Setup-Guide-COLD-WALLET)
