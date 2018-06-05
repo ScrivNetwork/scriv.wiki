@@ -1,5 +1,5 @@
-| Approx. month from chain launch  | Block number | Block reward (PoW+MN)  | Coin emission during period
-| ------------- | ------------- | ------------- | ------------- |
+| Approx. month from chain launch  | Block number | Block reward (PoW+MN)  | Coin emission during period | Circulating Supply |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | 27648 | 2 | 9.60 | 24000000 | 24000000 |
 | 54489.6 | 86500 | 17.20 | 830400 | 24830400 |
 | 85708.8 | 100900 | 24.80 | 247680 | 25078080 |
