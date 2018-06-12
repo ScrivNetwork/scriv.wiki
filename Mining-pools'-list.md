@@ -16,6 +16,12 @@
 
 ***
 
+[MESGO](https://www.mesgo.net/):
+
+`-a tribus -o stratum+tcp://eu.mesgo.net:8533 -u YOUR_WALLET_ADDRESS -p c=SCRIV`
+
+***
+
 [Protopool](https://protopool.net/):
 
 `-a tribus -o stratum+tcp://eu1.protopool.net:8523 -u SCRIV_WALLET -p c=SCRIV -R 3`
