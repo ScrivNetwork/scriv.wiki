@@ -1,17 +1,11 @@
-1. Download miner:
-* [CCMINER for NVIDIA GPU](http://scriv.network/files/ccminer-x64-2.2.4-cuda9.zip);
-* [SGMINER for AMD GPU](http://scriv.network/files/sgminer-gm.zip);
-* [CPUMINER for CPU](http://scriv.network/files/cpuminer.zip).
+1. Download latest version of miner:
+* [CCMINER for NVIDIA GPU](https://github.com/tpruvot/ccminer/releases);
+* [SGMINER for AMD GPU](https://github.com/genesismining/sgminer-gm/releases);
+* [CPUMINER for CPU](https://github.com/JayDDee/cpuminer-opt/releases).
 
-1. Extract archive and open folder, where you will see “SCRIV-POOL.bat” file;
+1. Create a `.bat` file and insert configuration of [desired mining pool](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list).
 
-1. Right-click on it -> "Edit";
-
-1. Change `INSERT_YOUR_ADDRESS` with your wallet address. Close file, saving changes;
-
-1. Double-click “SCRIV-POOL.bat” to run it.
-
-1. You can track mining process at [pw.scriv.network](http://pw.scriv.network/).
+1. Change `INSERT_YOUR_ADDRESS` with your wallet address. Close file, saving changes.
 
 ***
 
