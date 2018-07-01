@@ -43,3 +43,9 @@
 [MiningPoolFun](https://miningpoolfun.club/):
 
 `-a tribus -o stratum+tcp://miningpoolfun.club:8533 -u WALLET-ADDRESS -p c=SCRIV`
+
+***
+
+[Zergpool](http://zergpool.com):
+
+`-o stratum+tcp://tribus.mine.zergpool.com:8533 -u <YOURSCRIVWALLET> -p c=SCRIV,mc=SCRIV`
