@@ -4,6 +4,12 @@
 
 ***
 
+[BSOD](https://bsod.pw/):
+
+-a tribus -o stratum+tcp://eu.bsod.pw:2354 -u WALLET.rig
+
+***
+
 [Arcpool](https://arcpool.com/):
 
 `-a tribus -o stratum+tcp://eu1.arcpool.com:1709 -u <WALLET_ADDRESS> -p c=SCRIV -R 5`
