@@ -6,7 +6,7 @@
 
 [BSOD](https://bsod.pw/):
 
--a tribus -o stratum+tcp://eu.bsod.pw:2354 -u WALLET.rig
+`-a tribus -o stratum+tcp://eu.bsod.pw:2354 -u WALLET.rig`
 
 ***
 
