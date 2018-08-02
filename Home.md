@@ -25,7 +25,7 @@ with hash, provided by data manufacture.
 **Document timestamping**
 
 Can be used law sphere where originality of data plays core role. SCRIV
-network can all provided digital data (documents, photos, videos) was not modified
+network can verify that all provided digital data (documents, photos, videos) was not modified
 since it’s registration date.
 
 **Checking for document integrity**
