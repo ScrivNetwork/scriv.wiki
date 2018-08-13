@@ -6,7 +6,7 @@
 
 ## Guides
 **Wallet instalation**
-[MacOS Wallet](https://github.com/ScrivNetwork/scriv/wiki/Mac-OS-X-Build-Instructions-and-Notes-for-ScrivCore)
+- [MacOS Wallet](https://github.com/ScrivNetwork/scriv/wiki/Mac-OS-X-Build-Instructions-and-Notes-for-ScrivCore)
 
 **Masternodes**
 - [Cold Automatic Wallet Guide](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Semi-Auto-Masternode-Setup-Guide-COLD-WALLET)
