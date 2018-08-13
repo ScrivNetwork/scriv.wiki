@@ -5,7 +5,7 @@
 - [SCRIV coin emission](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-coin-emission)
 
 ## Guides
-*Wallet instalation*
+**Wallet instalation**
 [MacOS Wallet](https://github.com/ScrivNetwork/scriv/wiki/Mac-OS-X-Build-Instructions-and-Notes-for-ScrivCore)
 
 **Masternodes**
