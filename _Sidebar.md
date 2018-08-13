@@ -5,6 +5,9 @@
 - [SCRIV coin emission](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-coin-emission)
 
 ## Guides
+*Wallet instalation*
+[MacOS Wallet](https://github.com/ScrivNetwork/scriv/wiki/Mac-OS-X-Build-Instructions-and-Notes-for-ScrivCore)
+
 **Masternodes**
 - [Cold Automatic Wallet Guide](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-Semi-Auto-Masternode-Setup-Guide-COLD-WALLET)
 - [Cold Manual Wallet Guide](https://github.com/ScrivNetwork/scriv/wiki/SCRIV--Masternode-Setup-Guide-COLD-WALLET)
