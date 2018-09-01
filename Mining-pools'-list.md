@@ -22,6 +22,12 @@
 
 ***
 
+[OnePool.FR](http://onepool.fr/):
+
+`-a tribus -o stratum+tcp://onepool.fr:8533 -u [Wallet Address] -p`
+
+***
+
 [MESGO](https://www.mesgo.net/):
 
 `-a tribus -o stratum+tcp://eu.mesgo.net:8533 -u YOUR_WALLET_ADDRESS -p c=SCRIV`
