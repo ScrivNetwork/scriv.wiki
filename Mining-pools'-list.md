@@ -61,3 +61,15 @@
 [Zergpool](http://zergpool.com):
 
 `-o stratum+tcp://tribus.mine.zergpool.com:8533 -u <YOURSCRIVWALLET> -p c=SCRIV,mc=SCRIV`
+
+***
+
+[BlockMasters](http://blockmasters.co):
+
+`-o -o stratum+tcp://blockmasters.co:<PORT> -u <WALLET_ADDRESS>`
+
+***
+
+[BlazePool](http://www.blazepool.com/):
+
+`stratum+tcp://tribus.mine.blazepool.com:<PORT> -u <WALLET> -p c=BTC[,<OPTIONS>]`
