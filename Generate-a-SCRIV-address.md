@@ -3,4 +3,4 @@ After your wallet is synced you can generate an address by going to the **"Recei
 ![](https://image.ibb.co/d3WPhf/image.png)<br/>
 Then **click "Request payment"**.<br/>
 The popup generates an address you can use and allows you to directly copy it to your clipboard:</br>
-https://image.ibb.co/fjcTa0/image.png<br/>
+![](https://image.ibb.co/fjcTa0/image.png)<br/>
