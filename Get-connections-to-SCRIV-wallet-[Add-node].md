@@ -10,8 +10,8 @@ After installing the wallet and sometime later, perhaps 10 minutes without a con
 
 ## Ok How do I do this?
 
-Open the wallet configuration file from the "Tools" > "Open Wallet Configuration file"<br/>
-Go to the end of the document and copy to the addnode lines:<br/>
+**Open the wallet configuration file** from the "Tools" > "Open Wallet Configuration file"<br/>
+Go to the end of the document and **copy** following **addnode lines**:<br/>
 
 ```addnode=185.243.112.228:7979
 addnode=185.243.112.228:7979
@@ -22,6 +22,6 @@ addnode=45.32.237.234:7979
 addnode=80.211.41.63:7979
 ```
 
-Save this _(scriv.conf)_ file and restart the wallet. After some time you will start seeing connections to the network.
+**Save** this _(scriv.conf)_ **file** and **restart the wallet**. After some time you will start seeing connections to the network.
 
 This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
