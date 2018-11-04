@@ -2,4 +2,6 @@
 1. Input encryption key > Press "OK"
 1. You are beautiful
 
+**DON'T TELL THIS ENCRYPTION KEY TO ANYONE. KEEP IT PRIVATE!**
+
 ### This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
