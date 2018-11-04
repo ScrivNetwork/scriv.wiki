@@ -1,7 +1,5 @@
 - [Home](https://github.com/ScrivNetwork/scriv/wiki)
-
 - [Mining pools' list](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list)
-
 - [SCRIV coin emission](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-coin-emission)
 
 ## How to:
