@@ -9,6 +9,7 @@
 * [Get connections to wallet](https://github.com/ScrivNetwork/scriv/wiki/Get-connections-to-wallet-%5BAdd-node%5D)
 * [Encrypt the wallet](https://github.com/ScrivNetwork/scriv/wiki/Encrypt-the-wallet)
 * [Backup the wallet](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-wallet)
+* [Backup the Private Keys](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-Private-Keys)
 
 
 ## Guides:
