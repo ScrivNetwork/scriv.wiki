@@ -5,8 +5,8 @@
 - [SCRIV coin emission](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-coin-emission)
 
 ## How to:
-* [Generate address](https://github.com/ScrivNetwork/scriv/wiki/Generate-a-SCRIV-address)
-* [Get connections to wallet [Add node]](https://github.com/ScrivNetwork/scriv/wiki/Get-connections-to-SCRIV-wallet-%5BAdd-node%5D)
+* [Generate an address](https://github.com/ScrivNetwork/scriv/wiki/Generate-an-address)
+* [Get connections to wallet [Add node]](https://github.com/ScrivNetwork/scriv/wiki/Get-connections-to-wallet-%5BAdd-node%5D)
 
 ## Guides:
 **Wallet installation**
