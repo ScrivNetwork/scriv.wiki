@@ -12,7 +12,7 @@
 * [Synchronize with a bootstrap file](https://github.com/ScrivNetwork/scriv/wiki/Synchronize-with-a-bootstrap-file)
 
 ## Guides:
-**Wallet installation**
+**Wallet compilation**
 - [MacOS Wallet](https://github.com/ScrivNetwork/scriv/wiki/Mac-OS-X-Build-Instructions-and-Notes-for-ScrivCore)
 
 **Masternodes**
