@@ -23,5 +23,3 @@ addnode=80.211.41.63:7979
 ```
 
 **Save** this _(scriv.conf)_ **file** and **restart the wallet**. After some time you will start seeing connections to the network.
-
-### This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
