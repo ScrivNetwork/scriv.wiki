@@ -4,7 +4,10 @@
 
 - [SCRIV coin emission](https://github.com/ScrivNetwork/scriv/wiki/SCRIV-coin-emission)
 
-## Guides
+## How to:
+[Generate SCRIV address](https://github.com/ScrivNetwork/scriv/wiki/Generate-a-SCRIV-address)
+
+## Guides:
 **Wallet installation**
 - [MacOS Wallet](https://github.com/ScrivNetwork/scriv/wiki/Mac-OS-X-Build-Instructions-and-Notes-for-ScrivCore)
 
