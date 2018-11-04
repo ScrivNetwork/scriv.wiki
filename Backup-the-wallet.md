@@ -1,6 +1,7 @@
 The **`wallet.dat` file holds your coins** and **it should be backed up** to multiple locations.<br/>
 
 This **file can be found**, by default, at:</br>
+
 For Windows OS: `C:\Users\YOURUSERNAME\AppData\Roaming\ScrivCore`<br/>
 For Linux OS: `/root/.scrivcore`<br/>
 For Mac OS: `Library/Application Support/ScrivCore`<br/>
