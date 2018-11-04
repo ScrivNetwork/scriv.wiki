@@ -8,6 +8,7 @@
 * [Generate an address](https://github.com/ScrivNetwork/scriv/wiki/Generate-an-address)
 * [Get connections to wallet](https://github.com/ScrivNetwork/scriv/wiki/Get-connections-to-wallet-%5BAdd-node%5D)
 * [Backup the wallet](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-wallet)
+* [Encrypt the wallet](https://github.com/ScrivNetwork/scriv/wiki/Encrypt-the-wallet)
 
 ## Guides:
 **Wallet installation**
