@@ -1,5 +1,5 @@
 1. "Settings" > "Encrypt wallet"
-1. Input encryption key > Press "OK"
+1. Input any encryption key > Press "OK"
 1. You are beautiful
 
 **DON'T TELL THIS ENCRYPTION KEY TO ANYONE. KEEP IT PRIVATE!**
