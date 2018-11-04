@@ -18,5 +18,3 @@ If you do not see the `Appdata` folder you can unhide it by following [this inst
 1. Click "Save"
 
 ![1](https://image.ibb.co/jUvEXf/image.png)
-
-### This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
