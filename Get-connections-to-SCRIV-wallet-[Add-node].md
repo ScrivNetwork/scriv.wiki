@@ -8,7 +8,7 @@ After installing the wallet and sometime later, perhaps 10 minutes without a con
 
 ![](https://image.ibb.co/ikmzhf/image.png)
 
-## Ok How do I do this?
+## Ok, How do I do this?
 
 **Open the wallet configuration file** from the "Tools" > "Open Wallet Configuration file"<br/>
 Go to the end of the document and **copy** following **addnode lines**:<br/>
