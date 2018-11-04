@@ -29,9 +29,5 @@
 
 ## Links
 - [Website](https://scriv.network/)
-- [SteemIt](https://steemit.com/@scriv)
-- [Twitter](https://twitter.com/scriv_network)
-- [Facebook](https://www.facebook.com/scriv.network)
-- [Discord](https://discordapp.com/invite/9cjv5RW)
-- [Telegram](https://t.me/scriv_network)
-- [BitcoinTalk](https://bitcointalk.org/index.php?topic=3097184.0)
+- [Block Explorer](https://explorer.scriv.network/)
+- [Coin total supply](https://explorer.scriv.network/ext/getmoneysupply)
