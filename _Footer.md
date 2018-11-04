@@ -1,1 +1,1 @@
-<a href="https://scriv.network/"><img src="https://image.ibb.co/iXSyMJ/Untitled_min.png"/>
+### This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
