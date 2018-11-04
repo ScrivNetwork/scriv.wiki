@@ -19,7 +19,8 @@ addnode=199.247.15.68:7979
 addnode=45.32.135.51:7979
 addnode=37.57.12.97:7979
 addnode=45.32.237.234:7979
-addnode=80.211.41.63:7979```
+addnode=80.211.41.63:7979
+```
 
 Save this _(scriv.conf)_ file and restart the wallet. After some time you will start seeing connections to the network.
 
