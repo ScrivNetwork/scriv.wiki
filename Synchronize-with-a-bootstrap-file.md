@@ -12,5 +12,3 @@ Where is the data directory?
 * For Windows OS: `C:\Users\YOURUSERNAME\AppData\Roaming\ScrivCore`<br/>
 * For Linux OS: `/root/.scrivcore`<br/>
 * For Mac OS: `Library/Application Support/ScrivCore`<br/>
-
-### This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
