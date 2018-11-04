@@ -1,5 +1,7 @@
 Private Keys are the ultimate backup to the coins in your wallet. `wallet.dat` can be secured with a password that does not allow restoring without that password. Private keys can be restored without a password. Each address generated will have a separate private key. This is all done through the debug console which can be found under "Tools" > "Debug Console".
 
+![](https://image.ibb.co/n11osf/image.png)
+
 As you have encrypted your wallet, you now need to unlock it from within the console to perform these additional tasks. To **unlock the wallet** go to "Settings" > "Unlock Wallet".
 
 After the wallet is unlocked in **type** `listaddressgroupings` in the console.
