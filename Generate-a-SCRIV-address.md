@@ -5,4 +5,4 @@ Then **click "Request payment"**.<br/>
 The popup generates an address you can use and allows you to directly copy it to your clipboard:</br>
 ![](https://image.ibb.co/fjcTa0/image.png)<br/>
 
-This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).
+<u>This article did not help? Reach us at [Discord](https://discord.io/scriv), [Telegram](https://t.me/scriv_network) or [Email](contact@scriv.network).</u>
