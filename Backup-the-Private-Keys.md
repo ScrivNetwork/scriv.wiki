@@ -10,5 +10,5 @@ This will list all the addresses associated with this SCRIV wallet. All SCRIV ad
 
 While still in console **type** `dumpprivkey`. The console will now output your private key for that address. Repeat the process for all your addresses and store the private key somewhere safe (away from your computer on a couple of backups).
 
-**IMPORTANT!
+**IMPORTANT!<br/>
 DON'T SEND THIS PRIVATE KEYS TO ANYONE. HE CAN RECOVER YOUR WALLET AND SPEND YOUR SCRIV COINS!**
