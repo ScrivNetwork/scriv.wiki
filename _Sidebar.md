@@ -10,6 +10,7 @@
 * [Encrypt the wallet](https://github.com/ScrivNetwork/scriv/wiki/Encrypt-the-wallet)
 * [Backup the wallet](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-wallet)
 * [Backup the Private Keys](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-Private-Keys)
+* [Restore from the Private Key](https://github.com/ScrivNetwork/scriv/wiki/Restore-from-the-Private-Key)
 
 
 ## Guides:
