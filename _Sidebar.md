@@ -6,7 +6,7 @@
 
 ## How to:
 * [Generate an address](https://github.com/ScrivNetwork/scriv/wiki/Generate-an-address)
-* [Get connections to wallet [Add node]](https://github.com/ScrivNetwork/scriv/wiki/Get-connections-to-wallet-%5BAdd-node%5D)
+* [Get connections to wallet](https://github.com/ScrivNetwork/scriv/wiki/Get-connections-to-wallet-%5BAdd-node%5D)
 * [Backup the wallet](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-wallet)
 
 ## Guides:
