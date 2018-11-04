@@ -148,8 +148,10 @@ Open Putty and login to your VPS as root.
 
 Run:
 
-```wget https://raw.githubusercontent.com/ScrivNetwork/scripts/master/scriv_mn_install.sh && chmod +x scriv_mn_install.sh && ./scriv_mn_install.sh
 ```
+wget https://raw.githubusercontent.com/ScrivNetwork/scripts/master/scriv_mn_install.sh && chmod +x scriv_mn_install.sh && ./scriv_mn_install.sh
+```
+
 Follow the instructions. Setup process can take 30-50 min.
 
 Wait for a wallet to synchronize all blocks. When `blocks` value will be equal to last block at [Block Explorer](https://explorer.scriv.network/), that means, you are ready to next step.
