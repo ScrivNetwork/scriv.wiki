@@ -6,7 +6,7 @@ If you technical support queries, we can be reached on [Discord](https://discord
 
 ***
 
-The current version of the Scriv wallet **download** can always be found at [Releases](https://github.com/ScrivNetwork/scriv/releases)
+The current version of the Scriv wallet **download** can always be found at **[Releases](https://github.com/ScrivNetwork/scriv/releases)**
 
 **On first launch** of your Scriv wallet you need to wait until your **client is fully synced** before you can use all the wallet functions.
 
