@@ -19,7 +19,7 @@ _This guide will show how to setup Vultr VPS, but you can use any other service.
 1. Visit Vultr website and create an account: https://www.vultr.com/?ref=7297544.
 1. Go to “Billing” and use any convenient method to top-up your account (10USD will be enough for first time).
 1. Go to “Servers” and press “+” (top right corner) to deploy new server.
-1. Choose server location (_You can choose closest to you_) -> Choose server type (_Ubuntu 14.04_) -> Choose server size (_Server priced at 5$/mo usually enough_) -> Enter server name or leave it blank -> Press “Deploy now”.
+1. Choose server location (_You can choose closest to you_) -> Choose server type (_Ubuntu 16.04_) -> Choose server size (_Server priced at 5$/mo usually enough_) -> Enter server name or leave it blank -> Press “Deploy now”.
 1. Server will be deployed in a while.
 1. Go to server’s details page. You will see server’s IP Address, Username and Password.
 1. To access VPS download and install Putty.
