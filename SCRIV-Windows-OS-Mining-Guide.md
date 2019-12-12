@@ -1,7 +1,7 @@
 1. Download latest version of miner:
-* [CCMINER for NVIDIA GPU](https://github.com/tpruvot/ccminer/releases);
-* [SGMINER for AMD GPU](https://github.com/genesismining/sgminer-gm/releases);
-* [CPUMINER for CPU](https://github.com/JayDDee/cpuminer-opt/releases).
+* * [CCMINER for NVIDIA GPU](https://github.com/tpruvot/ccminer/releases);
+* * [SGMINER for AMD GPU](https://github.com/genesismining/sgminer-gm/releases);
+* * [CPUMINER for CPU](https://github.com/JayDDee/cpuminer-opt/releases).
 
 1. Create a `.bat` file and insert configuration of [desired mining pool](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list).
 
