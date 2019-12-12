@@ -6,6 +6,13 @@
    * [SuprMiner by ocminer](https://github.com/ocminer/suprminer);
    * [CCminer by tpruvot](https://github.com/tpruvot/ccminer);
    * [CCminer by carsenk](https://github.com/carsenk/ccminer).
+* AMD GPU
+   * [WildRig Multi by andru-kun](https://github.com/andru-kun/wildrig-multi/releases);
+   * [NSGminer by ghostlander](https://github.com/ghostlander/nsgminer);
+   * [SGminer by carsenk](https://github.com/carsenk/sph-sgminer-tribus).
+* CPU
+   * [CPU Miner Multi by tpruvot](https://github.com/tpruvot/cpuminer-multi);
+   * [CPU Miner Multi by carsenk](https://github.com/carsenk/cpuminer-multi).
 
 1. Create a `.bat` file and insert configuration of [desired mining pool](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list).
 
