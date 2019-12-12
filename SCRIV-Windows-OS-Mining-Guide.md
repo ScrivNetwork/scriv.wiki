@@ -1,8 +1,11 @@
-1. Download latest version of miner:
+1. Download latest version of a miner (choose any of the following):
 * NVIDIA GPU
-   * [CCMINER for NVIDIA GPU](https://github.com/tpruvot/ccminer/releases);
-   * [SGMINER for AMD GPU](https://github.com/genesismining/sgminer-gm/releases);
-   * [CPUMINER for CPU](https://github.com/JayDDee/cpuminer-opt/releases).
+   * [T-Rex by trexminer](https://github.com/trexminer/T-Rex);
+   * [CryptoDredge](https://cryptodredge.org/);
+   * [Z-Enemy](https://bitcointalk.org/index.php?topic=3378390.0);
+   * [SuprMiner by ocminer](https://github.com/ocminer/suprminer);
+   * [CCminer by tpruvot](https://github.com/tpruvot/ccminer);
+   * [CCminer by carsenk](https://github.com/carsenk/ccminer).
 
 1. Create a `.bat` file and insert configuration of [desired mining pool](https://github.com/ScrivNetwork/scriv/wiki/Mining-pools'-list).
 
