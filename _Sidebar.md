@@ -9,7 +9,7 @@
 * [Backup the wallet](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-wallet)
 * [Backup the Private Keys](https://github.com/ScrivNetwork/scriv/wiki/Backup-the-Private-Keys)
 * [Restore from the Private Key](https://github.com/ScrivNetwork/scriv/wiki/Restore-from-the-Private-Key)
-* [Synchronize with a bootstrap file](https://github.com/ScrivNetwork/scriv/wiki/Synchronize-with-a-bootstrap-file)
+* [Synchronize with a snapshot file](https://github.com/ScrivNetwork/scriv/wiki/Synchronize-with-a-bootstrap-file)
 
 ## Guides:
 **Wallet compilation**
