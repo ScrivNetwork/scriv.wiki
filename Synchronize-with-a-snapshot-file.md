@@ -14,4 +14,4 @@ Where is the data directory?
 * For Mac OS: `Library/Application Support/ScrivCore`<br/>
 
 Where to get the snapshot?
-The fresh snapshot is included in every new release: https://github.com/ScrivNetwork/scriv/releases/
+The fresh snapshot is included in every new release: [Scriv Releases](https://github.com/ScrivNetwork/scriv/releases/).
